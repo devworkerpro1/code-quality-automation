@@ -3,7 +3,7 @@ const globals = require("globals");
 
 module.exports = [
   {
-    ignores: ["node_modules/**", "coverage/**"]
+    ignores: ["node_modules/**", "coverage/**"],
   },
 
   js.configs.recommended,
@@ -16,17 +16,17 @@ module.exports = [
       sourceType: "commonjs",
       globals: {
         ...globals.node,
-        ...globals.jest
-      }
+        ...globals.jest,
+      },
     },
 
     rules: {
       "no-unused-vars": "error",
       "no-undef": "error",
       "no-console": "warn",
-      "eqeqeq": "error",
-      "semi": ["error", "always"],
-      "quotes": ["error", "double"]
-    }
-  }
+      eqeqeq: "error",
+      semi: ["error", "always"],
+      quotes: ["error", "double"],
+    },
+  },
 ];
