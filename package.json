@@ -2,9 +2,14 @@
   "name": "code-quality-automation",
   "version": "1.0.0",
   "description": "Github actions pipeline that automatically checks JavaScript code quality using ESLint and Prettier",
+  "private": true,
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "quality": "npm run lint && npm run format:check"
   },
   "repository": {
     "type": "git",
