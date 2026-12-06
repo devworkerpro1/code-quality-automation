@@ -1,0 +1,27 @@
+{
+  "name": "code-quality-automation",
+  "version": "1.0.0",
+  "description": "Github actions pipeline that automatically checks JavaScript code quality using ESLint and Prettier",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devworkerpro1/code-quality-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/devworkerpro1/code-quality-automation/issues"
+  },
+  "homepage": "https://github.com/devworkerpro1/code-quality-automation#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
+  }
+}
